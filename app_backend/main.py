@@ -545,3 +545,6 @@ def optimize_result(opt_id: str):
         return {"status": d["status"], "error": d["error"]}
     return d["result"]
 
+@app.get("/health")
+def health():
+    return {"ok": True}
